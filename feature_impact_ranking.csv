@@ -1,0 +1,55 @@
+Feature,Impact
+bedrooms,0.1927460165371847
+bathrooms,0.16152586932332605
+longitude,0.12043277389082864
+latitude,0.10340987373475394
+accommodates,0.08014887617798414
+room_type_Entire home/apt,0.06797797667561226
+number_of_reviews,0.04927673446894536
+city_DC,0.027920781321514414
+host_response_rate,0.025667962882971105
+cleaning_fee,0.019185939285123906
+beds,0.018618411556342782
+review_scores_rating,0.018447721056776514
+host_identity_verified,0.016830775043509046
+property_type_Loft,0.010734620383116615
+instant_bookable,0.008667654358499257
+property_type_Villa,0.008620179166984076
+property_type_House,0.008580365077960696
+room_type_Private room,0.008098756349059887
+cancellation_policy_strict,0.0069388703691574
+cancellation_policy_flexible,0.006761817254305911
+cancellation_policy_moderate,0.006626956293955926
+property_type_Condominium,0.006469933283607008
+property_type_Townhouse,0.005955008203260692
+property_type_Apartment,0.005120276453563412
+city_NYC,0.0027965906960454546
+city_LA,0.002132228539943542
+bed_type_Futon,0.001873176210448416
+city_SF,0.0016336304986022013
+property_type_Bed & Breakfast,0.0011686902018262025
+bed_type_Real Bed,0.0011070653317009752
+city_Chicago,0.0009351784106928941
+room_type_Shared room,0.0008670720820845825
+host_has_profile_pic,0.0006348723232887997
+property_type_Other,0.00042426229276576526
+cancellation_policy_super_strict_30,0.0003445207108648255
+bed_type_Pull-out Sofa,0.00032695031924013
+property_type_Guesthouse,0.0002441433440257995
+bed_type_Couch,0.00020025991376275128
+city_Boston,0.0001436778040204211
+property_type_Timeshare,9.170374695463076e-05
+property_type_Serviced apartment,7.984517081177489e-05
+property_type_Bungalow,7.472220739220803e-05
+bed_type_Airbed,3.523375489207789e-05
+property_type_Dorm,3.4574997699668925e-05
+property_type_Guest suite,3.086791006610799e-05
+property_type_Tent,1.3936130101515968e-05
+cancellation_policy_super_strict_60,1.373457624467411e-05
+property_type_Boutique hotel,1.0696763458674747e-05
+property_type_Camper/RV,9.523562755558045e-06
+property_type_Cabin,2.6629109684588648e-06
+property_type_Boat,2.622987314093936e-06
+property_type_Castle,1.6728247323321413e-06
+property_type_Hostel,1.1040763718496796e-06
+property_type_In-law,6.305525799447968e-07
