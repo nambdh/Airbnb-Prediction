@@ -1,11 +1,3 @@
-"""
-Airbnb Price Analysis
-Sections:
-1) Import Dataset
-2) Data Cleaning
-3) Exploratory Data Analysis (EDA)
-"""
-
 import pandas as pd
 import numpy as np
 from sklearn.compose import ColumnTransformer
@@ -177,7 +169,6 @@ def rank_feature_effects(estimator: Pipeline) -> pd.DataFrame:
             "Impact": np.abs(raw_scores),
         }
     )
-
     effects_df["Feature"] = (
         effects_df["Feature"]
         .str.replace("num__", "", regex=False)
@@ -319,7 +310,6 @@ def price_predicting(df: pd.DataFrame) -> None:
 
     best_estimator = next(item["Estimator"] for item in results if item["Model"] == best_model_name)
     feature_ranking_df = rank_feature_effects(best_estimator)
-
     print("\n--- Feature Impact Ranking (Descending) ---")
     print(feature_ranking_df.to_string(index=False))
 
@@ -329,5 +319,3 @@ def price_predicting(df: pd.DataFrame) -> None:
 
 
 price_predicting(df_clean)
-
-
