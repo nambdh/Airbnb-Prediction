@@ -303,6 +303,9 @@ def price_predicting(df: pd.DataFrame) -> None:
 
     print("\n--- Model Comparison (Lower RMSE is better) ---")
     print(results_df.to_string(index=False))
+    comparison_path = "model_comparison_results.csv"
+    results_df.to_csv(comparison_path, index=False)
+    print(f"\nSaved model comparison to: {comparison_path}")
 
     best_row = results_df.iloc[0]
     best_model_name = best_row["Model"]
